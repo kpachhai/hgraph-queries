@@ -1,0 +1,109 @@
+{
+  "data": {
+    "total": {
+      "aggregate": {
+        "count": 0
+      }
+    },
+    "tokenCreation": {
+      "aggregate": {
+        "count": 0
+      }
+    },
+    "tokenFreeze": {
+      "aggregate": {
+        "count": 0
+      }
+    },
+    "tokenUnfreeze": {
+      "aggregate": {
+        "count": 0
+      }
+    },
+    "tokenGrantKyc": {
+      "aggregate": {
+        "count": 0
+      }
+    },
+    "tokenRevokeKyc": {
+      "aggregate": {
+        "count": 0
+      }
+    },
+    "tokenDelete": {
+      "aggregate": {
+        "count": 0
+      }
+    },
+    "tokenUpdate": {
+      "aggregate": {
+        "count": 0
+      }
+    },
+    "tokenMint": {
+      "aggregate": {
+        "count": 0
+      }
+    },
+    "tokenBurn": {
+      "aggregate": {
+        "count": 0
+      }
+    },
+    "tokenWipe": {
+      "aggregate": {
+        "count": 0
+      }
+    },
+    "tokenAssociate": {
+      "aggregate": {
+        "count": 0
+      }
+    },
+    "tokenDissociate": {
+      "aggregate": {
+        "count": 0
+      }
+    },
+    "tokenFeeScheduleUpdate": {
+      "aggregate": {
+        "count": 0
+      }
+    },
+    "tokenPause": {
+      "aggregate": {
+        "count": 0
+      }
+    },
+    "tokenUnpause": {
+      "aggregate": {
+        "count": 0
+      }
+    },
+    "tokenUpdateNfts": {
+      "aggregate": {
+        "count": 0
+      }
+    },
+    "tokenReject": {
+      "aggregate": {
+        "count": 0
+      }
+    },
+    "tokenAirdrop": {
+      "aggregate": {
+        "count": 0
+      }
+    },
+    "tokenCancelAirdrop": {
+      "aggregate": {
+        "count": 0
+      }
+    },
+    "tokenClaimAirdrop": {
+      "aggregate": {
+        "count": 0
+      }
+    }
+  }
+}

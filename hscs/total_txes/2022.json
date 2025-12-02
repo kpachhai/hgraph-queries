@@ -1,0 +1,34 @@
+{
+  "data": {
+    "total": {
+      "aggregate": {
+        "count": 3076883
+      }
+    },
+    "contractCall": {
+      "aggregate": {
+        "count": 3072873
+      }
+    },
+    "contractCreate": {
+      "aggregate": {
+        "count": 1712
+      }
+    },
+    "contractUpdate": {
+      "aggregate": {
+        "count": 1884
+      }
+    },
+    "contractDelete": {
+      "aggregate": {
+        "count": 238
+      }
+    },
+    "ethereumTx": {
+      "aggregate": {
+        "count": 176
+      }
+    }
+  }
+}
